@@ -1,0 +1,19 @@
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+
+# Environment files
+*.env
+
+# Python virtual env
+.venv/
+
+# Uploads and generated files
+backend/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
